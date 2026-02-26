@@ -1,0 +1,11 @@
+{
+   "feeds": [
+  {"name":"Zerohedge","url":"https://www.zerohedge.com/rss"},
+  {"name":"NoBS BTC","url":"http://nobsbtc.com/rss"},
+  {"name":"Brownstone","url":"https://brownstone.org/feed"},
+  {"name":"Armstrong Economics","url":"https://armstrongeconomics.com/feed"},
+  {"name":"Google News
+ US/World","url":"https://news.google.com/rss/topics/CAAqJAgKIh5DQkFTRUFvSEwyMHZNRzFyZWhJRlpXNHRSMElvQUFQAQ?ceid
+ =US:en"}
+   ]
+ }           
